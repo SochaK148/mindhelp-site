@@ -83,3 +83,11 @@ a:focus-visible { outline:2px solid var(--mh-red); outline-offset:4px; }
  .mh-wordmark { font-size:1.2rem; }
 }
 @media (prefers-reduced-motion:reduce) { html{scroll-behavior:auto;} .mh-loading-mark {animation:none;} }
+
+/* Dokumenty (polityka prywatności) w tej samej otoczce co „O projekcie”. */
+.mh-legal section { padding:26px 0 8px; border-bottom:1px solid #e0d6ca; }
+.mh-legal section:last-of-type { border-bottom:0; }
+.mh-article h2 { margin:0 0 12px; font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.4rem,2.6vw,1.9rem); font-weight:500; line-height:1.25; letter-spacing:-.02em; color:var(--mh-ink); }
+.mh-article ul { margin:0 0 18px; padding-left:21px; }
+.mh-article li { margin-bottom:8px; font-size:1.04rem; line-height:1.8; color:#4e4641; }
+.mh-article .mh-eyebrow { color:var(--mh-red); font-size:.72rem; line-height:1.4; } /* .mh-article p nadpisywało kolor i rozmiar */
