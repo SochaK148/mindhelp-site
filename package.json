@@ -1,0 +1,12 @@
+{
+  "name": "mindhelp-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MindHelp.chat — strona ze sklepem Spreadshop: pliki statyczne z public/ i serwer Node bez zależności",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
